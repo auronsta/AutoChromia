@@ -151,8 +151,8 @@ def main():
         """
         <div style="text-align:center; font-size:14px;">
             Designed and developed by <b>Anurag Singh</b><br/>
-            <a href="https://github.com/anurag-m1" target="_blank">github.com/anurag-m1</a> |
-            <a href="https://instagram.com/ca_anuragsingh" target="_blank">instagram.com/ca_anuragsingh</a>
+            <a href="https://github.com/auronsta" target="_blank">github.com/auronsta</a> |
+            <a href="https://instagram.com/auronsta" target="_blank">instagram.com/auronsta</a>
         </div>
         """,
         unsafe_allow_html=True,

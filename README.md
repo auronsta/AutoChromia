@@ -52,5 +52,5 @@ Then open the local URL shown in terminal (usually `http://localhost:8501`).
 ## Credits
 
 Designed and developed by Anurag Singh  
-GitHub: [github.com/anurag-m1](https://github.com/anurag-m1)  
-Instagram: [instagram.com/ca_anuragsingh](https://instagram.com/ca_anuragsingh)
+GitHub: [github.com/auronsta](https://github.com/auronsta)  
+Instagram: [instagram.com/auronsta](https://instagram.com/auronsta)
